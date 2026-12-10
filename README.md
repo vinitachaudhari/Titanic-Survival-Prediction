@@ -70,4 +70,4 @@ This project demonstrates the use of Logistic Regression for a binary classifica
 
 It includes data cleaning, exploratory analysis, feature encoding, feature scaling, model training, and evaluation using classification metrics.
 
-**Note:** The current notebook has an issue in Gender encoding: the mapping produces missing values for the Gender column. The notebook fills these values during preprocessing, so the reported model results should be treated as results from this particular notebook run. Correct the encoding and retrain the model before treating the metrics as final.
+
